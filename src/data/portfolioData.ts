@@ -4,24 +4,7 @@ export const MEDIA_ASSETS = {
   senateHall: '/src/assets/images/senate_lecture_hall_1798125432556.jpg',
 } as const;
 
-export const CREATOR_WEBSITES = [
-  {
-    id: 'personal-portfolio',
-    title: 'My Portfolio Website',
-    url: 'https://dimpalkhambayat.github.io/dimpal-portfolio-website/',
-    category: 'Personal Showcase',
-    description:
-      'Explore projects, technical capabilities, design work, and contact details across software engineering and modern web development.',
-  },
-  {
-    id: 'incubation-centre',
-    title: 'College Incubation Centre Website',
-    url: 'https://dypcoeiincubationcentre.com/',
-    category: 'Official Institutional Platform',
-    description:
-      'Official website of the College Incubation Centre highlighting student startups, mentorship programs, innovation initiatives, and events.',
-  },
-] as const;
+export const INCUBATION_CENTER_URL = 'https://dypcoeiincubationcentre.com/';
 
 export interface MetricItem {
   value: string;

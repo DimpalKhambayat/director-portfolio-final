@@ -6,6 +6,7 @@
 import { useEffect, useState } from 'react';
 import { AboutSection } from './components/AboutSection';
 import { AchievementsSection } from './components/AchievementsSection';
+import { BackToTopButton } from './components/BackToTopButton';
 import { ContactSection } from './components/ContactSection';
 import { ExpertiseSection } from './components/ExpertiseSection';
 import { Footer } from './components/Footer';
@@ -68,6 +69,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <BackToTopButton />
     </div>
   );
 }
